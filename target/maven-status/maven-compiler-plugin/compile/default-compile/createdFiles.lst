@@ -1,0 +1,8 @@
+com\biblioteca\api\exception\DuplicateResourceException.class
+com\biblioteca\api\BibliotecaApiApplication.class
+com\biblioteca\api\controller\LibroController.class
+com\biblioteca\api\model\Libro.class
+com\biblioteca\api\service\LibroService.class
+com\biblioteca\api\repository\LibroRepository.class
+com\biblioteca\api\exception\GlobalExceptionHandler.class
+com\biblioteca\api\exception\ResourceNotFoundException.class
